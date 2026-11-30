@@ -1,0 +1,8 @@
+{
+  "appId": "ke.mamafua.app",
+  "appName": "Mama Fua",
+  "webDir": "www",
+  "backgroundColor": "#D9F4FF",
+  "server": { "androidScheme": "https" },
+  "android": { "allowMixedContent": false }
+}
