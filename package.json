@@ -5,7 +5,7 @@
   "description": "Mama Fua Android app (front end only, Capacitor)",
   "scripts": {
     "android:add": "cap add android && bash scripts/android-setup.sh && npm run assets",
-    "assets": "capacitor-assets generate --android --iconBackgroundColor #2AA7F5 --splashBackgroundColor #D9F4FF",
+    "assets": "capacitor-assets generate --android --iconBackgroundColor=\"#2AA7F5\" --splashBackgroundColor=\"#D9F4FF\"",
     "sync": "cap sync android",
     "open": "cap open android",
     "apk": "cd android && ./gradlew assembleDebug"
